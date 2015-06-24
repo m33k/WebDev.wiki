@@ -6,3 +6,6 @@ It seems like html is the easy stuff. Css seems like it will be a challenge for 
 
 [6.21.2015]
 I was doing some research last night and apparently when I work on a new feature or bug fix or any addition I should create a branch then work on that branch and if all goes well merge it with the master. Learning WebDev and github is a double wammy. Pretty cool!
+
+[6.23.2015]
+So far CSS is not as bad as I thought. It just takes some getting used to. Right now I'm memorizing selectors and their properties, but not so bad. Hopefully in a few weeks I can have css down pack to make a fully hand coded html/css webpage. Oh! I found my first bug after learning the CSS Box Model. Why is it that IE, Chrome, and Firefox have some margin space on the browsers by default. Tomorrow I'm going to fix that in my code in the Master Branch...  That should be interesting... After this I'll be well on my way to Javascript. As it goes, Slow and Steady...
